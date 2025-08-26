@@ -1,0 +1,12 @@
+{
+  "functions": {
+    "pages/api/crop.js": {
+      "maxDuration": 300
+    }
+  },
+  "build": {
+    "env": {
+      "NODE_OPTIONS": "--max-old-space-size=3008"
+    }
+  }
+}
